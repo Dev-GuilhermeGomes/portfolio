@@ -77,7 +77,12 @@ export default function Home() {
               <p className="mt-4 max-w-xl text-xs leading-6 text-[var(--muted)]">A few sample builds that connect thoughtful design with solid engineering. Each one solves a different kind of problem.</p>
             </div>
             <div className="grid gap-5">
-              <ProjectCard name="ISTEC Space Manager" status="In development" copy="A platform that turns scattered data into clearer decisions." tags={["Laravel", "PostgreSQL", "Blade"]} imageUrl={`${basePath}/gestor-espacos.svg`} sourceUrl="https://github.com/Dev-GuilhermeGomes/Gestor-de-Reservas-de-Espacos-ISTEC" featured />
+              <ProjectCard 
+              name="ISTEC Space Manager"
+              status="In development"
+              copy="Platform for viewing and booking ISTEC rooms and spaces. It includes a public page for each space, a private dashboard for managing reservations, and a PostgreSQL database connection." 
+              tags={["Laravel", "PostgreSQL", "React"]} imageUrl={`${basePath}/gestor-espacos.svg`} 
+              sourceUrl="https://github.com/Dev-GuilhermeGomes/Gestor-de-Reservas-de-Espacos-ISTEC" featured />
               <div className="grid gap-5 md:grid-cols-2">
                 <ProjectCard
                   name="ProjetoFinalPWS"
